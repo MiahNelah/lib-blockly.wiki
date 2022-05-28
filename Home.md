@@ -1,7 +1,20 @@
-Welcome to the lib-blockly wiki!
-
-
 # Blocks
+
+## Variables blocks
+
+*placeholder*
+
+## Functions blocks
+
+*placeholder*
+
+## Math blocks
+
+*placeholder*
+
+## Text blocks
+
+*placeholder*
 
 ## Control blocks
 
@@ -20,3 +33,14 @@ _Example_:
 
 ![image](https://user-images.githubusercontent.com/1334405/170826231-a14aa41f-0fa2-4bd3-8235-d2c67c6bbc72.png)
 
+## Logic blocks
+
+*placeholder*
+
+## Loops blocks
+
+*placeholder*
+
+## List blocks
+
+*placeholder*

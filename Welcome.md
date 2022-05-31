@@ -4,13 +4,13 @@ Here you can find the documentation of the different blocks as well as examples 
 
 # Tutorials
 
-English : 
+English : https://github.com/MiahNelah/lib-blockly/wiki/First-steps
 
-French : 
+French : https://github.com/MiahNelah/lib-blockly/wiki/Premiers-pas
 
 # Documentation 
 
-English : 
+English : https://github.com/MiahNelah/lib-blockly/wiki
 
 French : 
 

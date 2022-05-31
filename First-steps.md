@@ -44,9 +44,9 @@ Well, it's exactly the same for blocks! Here is a small example in Foundry :
 
 ![image](https://user-images.githubusercontent.com/1334405/171280499-7deefc9c-261e-4fc6-88f5-d93c43a45961.png)
 
-We have three operations on the left ("Show chips", "View scene" and "Ban player") and three values on the right ("Current scene", "Get player 'GameMaster'" and "Selected chips"). Even try to link the "Show Scene" and "Selected Chips" blocks: Blockly will not link the blocks.
+We have three operations on the left ("Show tokens", "View scene" and "Ban player") and three values on the right ("Current scene", "Get user 'GameMaster'" and "Selected tokens"). Even try to link the "Show Scene" and "Selected tokens" blocks: Blockly will not link theses blocks.
 
-From the title of each block, it becomes quite clear that it is not possible to ban the chips or the current scene: it would not make sense. 
+From the title of each block, it becomes quite clear that it is not possible to ban the tokens or the current scene: it would not make sense. 
 
 Keep in mind that these limitations are not there to annoy you, but simply to indicate that you want to perform an invalid operation to avoid an error at runtime. But in the end, how can we be sure what kind of value we need? You should refer to the documentation of the block in case of doubt to help you out.
 

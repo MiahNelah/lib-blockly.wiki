@@ -108,3 +108,22 @@ Cette section contient les blocs permettant de travailler avec les listes de val
 
 Cette section spéciale contient tout un tas de blocs dédiés à des fonctionnalités propres à Foundry. Vous trouverez donc plusieurs sous-catégories, chacune correspondant à un élément du logiciel : les acteurs, les jetons, les scènes, etc. Dans la mesure du possible, il est recommandé d'utiliser un maximum les blocs de cette section et de ces sous-sections pour vos macros.
 
+# Un premier exemple
+
+Voici un premier exemple complet : 
+
+![image](https://user-images.githubusercontent.com/1334405/171286108-2a215831-8a07-4781-92b3-d8d2dc7d0355.png)
+
+Cela fait beaucoup de blocs de prime abord ! Mais si on décompose, on comprends que cela n'est pas si compliqué.
+La première action est le bloc "Si". Celui-ci accepte dans son encoche droite une condition. Cette condition se compose ici de trois sous-blocs : 
+ * "Les utilisateurs" permet de récupérer tous les utilisateurs connectés actuellement à Froundry. Ce bloc renvoit donc une liste d'utilisateur.
+ * "... est vide" est un bloc permettant de savoir si une liste de valeur (ici "Les utilisateurs) est vide ou non. La valeur retourne est Vrai ou Faux.
+ * "Non" permet d'inverser la valeur retournée par "... est vide". Mais pourquoi faire ça ? Tout simplement parcequ'il n'existe pas de bloc "... n'est pas vide".
+
+Cette première étape permet donc de vérifier que des utilisateurs sont actuellement connectés à Froundry. Si cette condition est vérifiée, alors les blocs à l'intérieur du bloc "Si" sont exécutés. Nous avons avons deux ici : "Amener à la scène" et "Envoyer un message".
+
+Le bloc "Amener à la scène" permet d'amener un ou plusieurs utilisateurs sur la scène de votre choix. Il a donc besoin de savoir deux informations que vous devinerez facilement : 
+ * les utilisateurs à amener : ici c'est très simple, on reprends le bloc "Les utilisateurs", il s'agit donc de tous les utilisateurs connectés
+ * la scène sur laquelle importer les joueurs : "Récupérer la scène 'Avernus'" nous permet de récupérer la scène nommée "Avernus". La liste déroulante présente ici est dynamique et récupère en temps réelle la liste de toutes les scènes dans votre monde.
+
+Le bloc "Envoyer un message" est très paramétrable. En effet, plutôt que de créer plein de blocs différents en fonction de la situation, il n'existe ici qu'un seul bloc qu'il est possible d'ajuster en fonction de vos préférence. Vous pouvez ainsi créer un message masqué par défaut, modifier le type du message ("IC", "OCC", etc). Enfin, vous pouvez fournir via l'encoche droite la chaîne de texte qui sera contenu dans le message. Cette chaîne de texte peut également être du HTML. Vous pourriez vous demander pourquoi, dans le cas du message à afficher, vous devez passer un bloc plutôt qu'avoir un champ à remploir (comme le texte de présentation juste en dessous). La raison derrière ce choix est que le contenu du message est potentiellement très dynamique : cela peut être un texte à votre main, mais aussi le nom d'un joueur ou d'un sort, le résultat d'un jet de dé, etc. 

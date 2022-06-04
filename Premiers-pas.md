@@ -6,7 +6,7 @@ Pour vous aider à créer une macro, vous allez donc avoir accès à des blocs. 
 
 Tout est fait dans ce module pour ne pas altérer les macros classiques. Pour pouvoir utiliser ce module, il faut expressément déclarer une macro comme étant une macro "Blockly". Ceci se fait très simplement en sélectionnant la valeur "Blockly" dans la liste déroulante "Type" de la fenêtre des macros : 
 
-![image](https://user-images.githubusercontent.com/1334405/171282628-b7d84f3a-d669-4f50-8d99-004177931e48.png)
+![image](https://user-images.githubusercontent.com/1334405/171998082-58be3c2e-ffa1-4451-995b-f9e51fa06ba2.png)
 
 Vous pouvez construire votre macro à partir de là.
 

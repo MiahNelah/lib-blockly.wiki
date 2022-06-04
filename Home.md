@@ -10,7 +10,7 @@ French : https://github.com/MiahNelah/lib-blockly/wiki/Premiers-pas
 
 # Documentation 
 
-English : https://github.com/MiahNelah/lib-blockly/wiki
+English : 
 
 French : 
 

@@ -6,7 +6,7 @@ To help you create a macro, you will have access to blocks. I advise you to conc
 
 Everything is done in this module not to alter the classic macros. In order to use this module, a macro must be explicitly declared as a "Blockly" macro. This is done very simply by selecting the "Blockly" value in the "Type" drop-down list in the macro window: 
 
-![image](https://user-images.githubusercontent.com/1334405/171282628-b7d84f3a-d669-4f50-8d99-004177931e48.png)
+![image](https://user-images.githubusercontent.com/1334405/171998070-c26360d7-6c2f-4299-9d52-c8328f1ad239.png)
 
 You can build your macro from there.
 
